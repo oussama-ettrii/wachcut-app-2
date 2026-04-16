@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" width="300" height="340">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1005"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="skin1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B5E3C"/>
+      <stop offset="100%" stop-color="#6B4226"/>
+    </linearGradient>
+    <linearGradient id="shirt1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#111"/>
+    </linearGradient>
+    <clipPath id="clip1">
+      <rect width="300" height="340" rx="0"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip1)">
+    <!-- Background -->
+    <rect width="300" height="340" fill="url(#bg1)"/>
+    <!-- Zellige pattern -->
+    <g opacity="0.08" stroke="#C9A84C" stroke-width="0.5" fill="none">
+      <path d="M0 40L40 0M40 80L80 40M80 120L120 80M120 160L160 120M160 200L200 160M200 240L240 200M240 280L280 240M280 320L320 280"/>
+      <path d="M0 120L120 0M120 240L240 120M0 200L200 0M200 340L300 240"/>
+      <path d="M20 0L0 20M60 0L0 60M100 0L0 100M140 0L0 140M180 0L0 180M220 0L0 220M260 0L0 260M300 0L0 300M300 40L40 300M300 80L80 300M300 120L120 300M300 160L160 300M300 200L200 300M300 240L240 300M300 280L280 300"/>
+    </g>
+    <!-- Gold bottom arc -->
+    <ellipse cx="150" cy="420" rx="220" ry="180" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+    <!-- Barber cape/shoulders -->
+    <path d="M30 340 Q50 240 150 230 Q250 240 270 340Z" fill="#1a1a1a"/>
+    <path d="M55 340 Q70 250 150 240 Q230 250 245 340Z" fill="#222"/>
+    <!-- Cape fold lines -->
+    <path d="M80 340 Q90 270 150 255" stroke="#333" stroke-width="1" fill="none"/>
+    <path d="M220 340 Q210 270 150 255" stroke="#333" stroke-width="1" fill="none"/>
+    <!-- Gold cape collar trim -->
+    <path d="M90 248 Q150 235 210 248" stroke="#C9A84C" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <!-- Neck -->
+    <rect x="132" y="200" width="36" height="40" rx="8" fill="url(#skin1)"/>
+    <!-- Head shape -->
+    <ellipse cx="150" cy="155" rx="62" ry="72" fill="url(#skin1)"/>
+    <!-- Ear left -->
+    <path d="M88 148 Q80 158 84 172 Q90 178 96 170 Q98 158 92 148Z" fill="#7a5230"/>
+    <!-- Ear right -->
+    <path d="M212 148 Q220 158 216 172 Q210 178 204 170 Q202 158 208 148Z" fill="#7a5230"/>
+    <!-- Hair — tight fade, dark -->
+    <path d="M88 140 Q90 80 150 72 Q210 80 212 140 Q200 108 150 104 Q100 108 88 140Z" fill="#1a0f08"/>
+    <!-- Hair fade sides -->
+    <path d="M88 140 Q86 120 92 108 Q96 102 100 108 Q94 118 94 140Z" fill="#2a1a10"/>
+    <path d="M212 140 Q214 120 208 108 Q204 102 200 108 Q206 118 206 140Z" fill="#2a1a10"/>
+    <!-- Beard — short Moroccan style -->
+    <path d="M108 190 Q110 215 150 222 Q190 215 192 190 Q180 200 150 202 Q120 200 108 190Z" fill="#1a0f08"/>
+    <path d="M110 185 Q108 195 112 200 Q116 188 110 185Z" fill="#1a0f08"/>
+    <path d="M190 185 Q192 195 188 200 Q184 188 190 185Z" fill="#1a0f08"/>
+    <!-- Mustache -->
+    <path d="M128 182 Q150 188 172 182 Q160 192 150 190 Q140 192 128 182Z" fill="#120b05"/>
+    <!-- Eyes -->
+    <ellipse cx="126" cy="150" rx="10" ry="7" fill="#1a0f08"/>
+    <ellipse cx="174" cy="150" rx="10" ry="7" fill="#1a0f08"/>
+    <ellipse cx="126" cy="150" rx="4" ry="4" fill="#2a1a0a"/>
+    <ellipse cx="174" cy="150" rx="4" ry="4" fill="#2a1a0a"/>
+    <circle cx="128" cy="148" r="1.5" fill="#fff" opacity="0.6"/>
+    <circle cx="176" cy="148" r="1.5" fill="#fff" opacity="0.6"/>
+    <!-- Eyebrows — thick, dark -->
+    <path d="M114 138 Q126 133 138 136" stroke="#1a0f08" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M162 136 Q174 133 186 138" stroke="#1a0f08" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- Nose -->
+    <path d="M148 158 Q144 170 140 175 Q150 178 160 175 Q156 170 152 158Z" fill="#7a5230" opacity="0.5"/>
+    <!-- Lips -->
+    <path d="M134 186 Q150 192 166 186" stroke="#5a3520" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Gold earring left -->
+    <circle cx="85" cy="168" r="3" fill="#C9A84C" opacity="0.8"/>
+    <!-- Scissors watermark -->
+    <g opacity="0.08" transform="translate(220,20) scale(0.7)">
+      <circle cx="15" cy="10" r="6" stroke="#C9A84C" stroke-width="1.5" fill="none"/>
+      <circle cx="35" cy="10" r="6" stroke="#C9A84C" stroke-width="1.5" fill="none"/>
+      <line x1="19" y1="14" x2="40" y2="35" stroke="#C9A84C" stroke-width="2"/>
+      <line x1="31" y1="14" x2="10" y2="35" stroke="#C9A84C" stroke-width="2"/>
+    </g>
+    <!-- Gold accent line bottom -->
+    <line x1="0" y1="338" x2="300" y2="338" stroke="#C9A84C" stroke-width="1.5" opacity="0.4"/>
+  </g>
+</svg>
